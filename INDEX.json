@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr9e-reuse-generation-2026-12-01",
+  "seal": "OMEGA-000001605",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T21:45:14Z",
+  "sealed_merkle_root": "162ab56534bd293d7e53791c8379ffa9b294e485ba946d0fd8ea07f1aefd1461",
+  "root_matches": true,
+  "study_verdict": "REUSE_GENERATION_ADVANTAGE_SUPPORTED"
+ }
+]
